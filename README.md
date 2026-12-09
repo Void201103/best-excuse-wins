@@ -17,7 +17,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-Deterministic: every run writes the same 120 bytes. No network, no secrets, no dependencies beyond the Python standard library.
+Deterministic: every run writes the same 108 bytes. No network, no secrets, no dependencies beyond the Python standard library.
 
 ---
 
